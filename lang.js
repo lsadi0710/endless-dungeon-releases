@@ -5,7 +5,7 @@
 (() => {
   const KEY = 'enlevel-site-lang';
   // 처음 온 사람의 언어. `npm run site -- --lang en` 처럼 빌드하면 scripts/build-site.mjs 가 이 줄을 바꾼다. null 이면 브라우저 언어
-  const DEFAULT_LANG = 'ko';
+  const DEFAULT_LANG = null;
   const root = document.documentElement;
   const meta = document.querySelector('meta[name="description"]');
   const ko = { title: document.title, desc: meta?.content };
